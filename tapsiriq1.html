@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Tapşırıq 1 - Position & z-index</title>
+    <style>
+        body {
+            background: #d9d9d9;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            position: relative;
+            width: 500px;
+            height: 300px;
+        }
+
+        .box {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+        }
+
+        .green {
+            background: green;
+            top: 20px;
+            left: 60px;
+            z-index: 1;
+        }
+
+        .blue {
+            background: blue;
+            top: 20px;
+            left: 230px;
+            z-index: 2;
+        }
+
+        .red {
+            background: red;
+            top: 110px;
+            left: 280px;
+            z-index: 3;
+        }
+
+        .yellow {
+            background: yellow;
+            top: 110px;
+            left: 140px;
+            z-index: 4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box green"></div>
+        <div class="box blue"></div>
+        <div class="box red"></div>
+        <div class="box yellow"></div>
+    </div>
+</body>
+</html>

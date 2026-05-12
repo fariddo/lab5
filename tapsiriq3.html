@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Tapşırıq 3 - Box Model</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: white;
+            padding: 40px;
+        }
+
+        .margin-box {
+            border: 1px dashed #555;
+            padding: 30px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .border-box {
+            background: #3aa57c;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .padding-box {
+            background: #e5e5e5;
+            border: 1px dashed #555;
+            padding: 30px;
+            text-align: center;
+            margin-top: 10px;
+            color: #000;
+        }
+
+        .content-box {
+            background: #ccc;
+            border: 1px dashed #555;
+            padding: 30px;
+            text-align: center;
+            margin-top: 10px;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="margin-box">
+        Margin
+        <div class="border-box">
+            Border
+            <div class="padding-box">
+                Padding
+                <div class="content-box">
+                    Content
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
